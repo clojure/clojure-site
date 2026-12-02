@@ -266,43 +266,43 @@ Clojure has several Java system properties that affect behavior:
 | `clojure.compile.path`
 | path
 | `classes`
-| Set the path to write compiled classes, default=classes
+| Set path to write compiled classes.
 | https://clojure.github.io/clojure/clojure.core-api.html#clojure.core/compile[compile]
 
 | `clojure.compiler.disable-locals-clearing`
 | boolean
 | `true`
-| Enable locals clearing during compilation
+| Enable locals clearing in compilation.
 | <<compilation#compiler_opts,Compiler options>>
 
 | `clojure.compiler.elide-meta=`
 | e.g. `[:doc :file :line :added]`
 | 
-| Set metadata keys to elide during compilation.
+| Elide metadata keys in compilation.
 | <<compilation#compiler_opts,Compiler options>>
 
 | `clojure.compiler.direct-linking`
 | boolean
 | `false`
-| Enable direct linking during compilation.
+| Enable direct linking in compilation.
 | <<compilation#compiler_opts,Compiler options>>
 
 | `clojure.deserialize.code`
 | `true`/`false`/`unknown`
 | `false`
-| Set `true` to allow function deserialization (since 1.12.8).
+| Enable code deserialization (since 1.12.8).
 | 
 
 | `clojure.spec.skip-macros`
 | boolean
 | `false`
-| Set `true` to skip spec checking on macroexpansion.
+| Set to skip spec checking on macroexpansion.
 | <<xref/../../../guides/faq#skip_macros,FAQ>>
 
 | `clojure.spec.check-asserts`
 | boolean
 | `false`
-| Set `true` to check spec assertions with `s/assert`.
+| Set to check spec assertions with `s/assert`.
 | <<xref/../../../guides/spec#_using_spec_for_validation,Spec for validation>>
 
 | `clojure.main.report`
@@ -314,7 +314,7 @@ Clojure has several Java system properties that affect behavior:
 | `clojure.server.<name>`
 | opts, see link
 | see link
-| Start a socket server.
+| Start a socket server with opts.
 | <<#socket_server,Socket server>>
 
 | `clojure.basis`

@@ -13,7 +13,7 @@ Clojure 1.12.8:
 
 * Function serialization is always allowed
 * Removes system property `clojure.serializable.fns`
-* Adds system property `clojure.deserialize.code` has been added with values true/false/unknown
+* Adds system property `clojure.deserialize.code` with values true/false/unknown
 * Adds dynamic var `*deserialize-code*`, initialized from system property to true/false/:unknown, default=false
   * In function deserialization:
     * If var is true, allow deserialization to continue

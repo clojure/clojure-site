@@ -275,8 +275,8 @@ Clojure has several Java system properties that affect behavior:
 | Enable locals clearing during compilation
 | <<compilation#compiler_opts,Compiler options>>
 
-| `clojure.compiler.elide-meta=[:doc :file :line :added]`
-| e.g. [:doc :file :line :added]
+| `clojure.compiler.elide-meta=`
+| e.g. `[:doc :file :line :added]`
 | 
 | Set metadata keys to elide during compilation.
 | <<compilation#compiler_opts,Compiler options>>
@@ -288,8 +288,8 @@ Clojure has several Java system properties that affect behavior:
 | <<compilation#compiler_opts,Compiler options>>
 
 | `clojure.deserialize.code`
-| true/false/unknown
-| false
+| `true`/`false`/`unknown`
+| `false`
 | Set `true` to allow function deserialization (since 1.12.8).
 | 
 
@@ -306,7 +306,7 @@ Clojure has several Java system properties that affect behavior:
 | <<xref/../../../guides/spec#_using_spec_for_validation,Spec for validation>>
 
 | `clojure.main.report`
-| `file\|stderr\|none`
+| `file`/`stderr`/`none`
 | `file`
 | Change where errors are reported on the command line.
 | <<#error_printing,Error printing>>

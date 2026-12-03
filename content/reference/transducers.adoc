@@ -167,9 +167,9 @@ Some transducers (such as *take*, *partition-all*, etc) require state during the
         ([result input]
           (let [prior @prev]
             (vreset! prev input)
-              (if (= prior input)
-                result
-                (xf result input))))))))
+            (if (= prior input)
+              result
+              (xf result input))))))))
 ----
 In dedupe, *prev* is a stateful container that stores the previous value during the reduction. The prev value is a volatile for performance, but it could also be an atom. The prev value will not be initialized until the transducing process starts (in a call to *transduce* for example). The stateful interactions are therefore contained within the context of the transducible process.
 

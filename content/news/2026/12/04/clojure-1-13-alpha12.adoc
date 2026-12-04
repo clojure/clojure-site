@@ -1,0 +1,65 @@
+= Clojure 1.13.0-alpha12
+Alex Miller
+2026-12-04
+:jbake-type: post
+
+Clojure 1.13.0-alpha12 is now available! Find download and usage information on the <<xref/../../../../../releases/downloads#,Downloads>> page.
+
+New functions / arities / support:
+
+* https://clojure.atlassian.net/browse/CLJ-2992[CLJ-2992] assoc-some - assoc only if val is not nil
+* https://clojure.atlassian.net/browse/CLJ-2333[CLJ-2333] clojure.java.io - add support for java.nio.file.Path
+* https://clojure.atlassian.net/browse/CLJ-2936[CLJ-2936] subs - could be more generic and accept CharSequence, not just String
+* https://clojure.atlassian.net/browse/CLJ-1720[CLJ-1720] regex? - add predicate for portability
+* https://clojure.atlassian.net/browse/CLJ-2996[CLJ-2996] vector-of - throws when used with reduce-kv
+
+Performance:
+
+* https://clojure.atlassian.net/browse/CLJ-2817[CLJ-2817] Return type hint is ignored for functions with primitive arities
+* https://clojure.atlassian.net/browse/CLJ-3000[CLJ-3000] Compile closure fields as final when possible
+* https://clojure.atlassian.net/browse/CLJ-2999[CLJ-2999] class - inline to Util/classOf
+* https://clojure.atlassian.net/browse/CLJ-2986[CLJ-2986] Remove volatiles for transient vector fields
+
+Fixes + tests:
+
+* https://clojure.atlassian.net/browse/CLJ-3002[CLJ-3002] function meta - Functions not "born" with meta use slow invoke path if added later
+* https://clojure.atlassian.net/browse/CLJ-2994[CLJ-2994] vector-of - reduce on dropped vector-of with 65505 or more elements never terminates
+* https://clojure.atlassian.net/browse/CLJ-2959[CLJ-2959] Closures with multiple captures emit nondeterministic bytecode
+* https://clojure.atlassian.net/browse/CLJ-2997[CLJ-2997] Reflective FI adapters differ in using truthy return logic
+* https://clojure.atlassian.net/browse/CLJ-3001[CLJ-3001] defrecord - add extmap tests
+* https://clojure.atlassian.net/browse/CLJ-2988[CLJ-2988] macro invocation type hints - add tests
+
+Error messages:
+
+* https://clojure.atlassian.net/browse/CLJ-2884[CLJ-2884] recur - arg mismatch message prints file name, not file path
+* https://clojure.atlassian.net/browse/CLJ-1548[CLJ-1548] protocols - methods with primitive type hints cause ClassCastException at callsites
+
+Docstrings:
+
+* https://clojure.atlassian.net/browse/CLJ-2476[CLJ-2476] future, send, send-of, pmap - note binding conveyance in docstring
+* https://clojure.atlassian.net/browse/CLJ-2329[CLJ-2329] partition-all - docstring should mention it returns vectors in transducer case
+* https://clojure.atlassian.net/browse/CLJ-2544[CLJ-2544] get - make docstring more like get-in
+* https://clojure.atlassian.net/browse/CLJ-2595[CLJ-2595] extend, etc - update docstring to mention Object
+* https://clojure.atlassian.net/browse/CLJ-2879[CLJ-2879] dedupe - docstring does not state that it returns a stateful transducer
+* https://clojure.atlassian.net/browse/CLJ-2890[CLJ-2890] read, read-string - update docstring link to edn-format.org
+
+Security (changes from 1.12.7 + 1.12.8):
+
+* https://clojure.atlassian.net/browse/CLJ-2998[CLJ-2998] Add code deserialization control
+* https://clojure.atlassian.net/browse/CLJ-2993[CLJ-2993] Make AFunction throw on [de]serialization unless clojure.serializable.fns=true
+
+== Try it out
+
+Update your deps.edn :deps with:
+
+[source]
+----
+org.clojure/clojure {:mvn/version "1.13.0-alpha12"}
+----
+
+Start a REPL with the Clojure CLI (any version) with:
+
+[source]
+----
+clj -Sdeps '{:deps {org.clojure/clojure {:mvn/version "1.13.0-alpha12"}}}'
+----

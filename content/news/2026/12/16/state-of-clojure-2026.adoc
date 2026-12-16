@@ -7,6 +7,10 @@ Alex Miller
 
 The highlight of 2026 was the release of the Clojure documentary, https://www.youtube.com/watch?v=Y24vK_QDLFg[How One Programmer’s Pet Project Changed the Way We Think About Software] by https://www.cultrepo.com/[CultRepo]. Everyone enjoyed learning how Rich Hickey created Clojure and the community that has formed around it. Also check out the companion https://www.youtube.com/watch?v=hc112UhpHow[Q&A video] and https://clojure.org/about/documentary[resource page].
 
+[#video]
+.Video
+video::Y24vK_QDLFg[youtube, width=400, height=225, title="Clojure: The Documentary"]
+
 == LLMs
 
 Perhaps in stark contrast to the very human-centric story of Clojure’s creation, we find the world of programming at an inflection point. Every discussion bends inexorably to the use (or non-use) of LLMs, what it means for our work, what it means to our industry, what it means to the profession of software development itself. Rich Hickey shared his thoughts in https://www.linkedin.com/pulse/ai-tool-rich-hickey-kjl8e/['AI' is Not a Tool]. Some other notable things worth checking out include Kris Jenkins’ https://www.youtube.com/watch?v=WhXPEmdNRpA[interview with Cameron Barre], and Felix Barbalet’s post https://felixbarbalet.com/simple-made-inevitable-the-economics-of-language-choice-in-the-llm-era/[Simple Made Inevitable: The Economics of Language Choice in the LLM Era]. Finally, we must highlight Stuart Halloway’s closing keynote from Clojure/Conj, https://www.youtube.com/watch?v=7yeH1DqK984[Making a Living (in the Age of AI)]. Don’t forget to look at the tree.
@@ -38,6 +42,8 @@ Another trend impossible to miss this year in the Clojure world was the rise of 
 More than ever, Clojure is now reaching an ever growing list of platforms and hosts. Perhaps the most exciting new platform is https://jank-lang.org/blog/2026-12-11-clojurenative/[ClojureNative] (formerly Jank), embracing C++ interop at its core. Jeaye Wilkerson has been working full-time leading this effort and gave an https://www.youtube.com/watch?v=tHgApFhevrQ[enticing presentation] at Clojure/Conj with a stunning reveal at the end (stick around for that if you watch). Check the history of the https://jank-lang.org/blog/[blog] this year for lots more details on error messages, custom IR, and more.
 
 In addition to ClojureNative, we’ve seen many new dialects introduced this year (accelerated by AI). From the survey, we see a broad range in use:
+
+image::/images/content/news/2026-12-16/dialects.png[Dialects]
 
 One of the benefits of simplicity is that the ideas of Clojure can spread. This opens new vistas, reaching new communities, new niches, and new capabilities that no one foresaw when Rich Hickey created Clojure. Dialects like ClojureDart, jolt, let-go and many more are adding new possibilities for native compilation, reaching iOS and Android clients, or targeting WASM.
 
@@ -85,7 +91,7 @@ Calva is a beginner-friendly place to start and Peter Strömberg has continued t
 
 The biggest Clojure event of the year was the https://2026.clojure-conj.org[2026 Clojure/Conj] in Charlotte, NC. We had an exciting day of workshops and two great days of talks. We’ve already linked some of those talks above, but check out https://www.youtube.com/watch?v=P5eO7BNyJao&list=PLAkHRk3lgU_Q[the playlist] to see everything!  There were also great Clojure events at https://clojuredays.org/dcd2026.html[Dutch Clojure Days], and https://babashka.org/conf/[babashka-conf].
 
-In 2027, we will see the return of https://euroclojure.org/[EuroClojure] in Prague, Czechia May 19-21, https://clojuredays.org/[Dutch Clojure Days] in Amsterdam May 15, https://2027.heartconf.eu/[HeartConf] in Mechelen, Belgium Aug 18-19, and https://clojure-conj.org[Clojure/Conj location and date TBD. We hope you get a chance to experience the Clojure community in person in 2027.
+In 2027, we will see the return of https://euroclojure.org/[EuroClojure] in Prague, Czechia May 19-21, https://clojuredays.org/[Dutch Clojure Days] in Amsterdam May 15, https://2027.heartconf.eu/[HeartConf] in Mechelen, Belgium Aug 18-19, and https://clojure-conj.org[Clojure/Conj] location and date TBD. We hope you get a chance to experience the Clojure community in person in 2027.
 
 If those conferences don’t work for you, Nubank is also sponsoring a https://sites.google.com/nubank.com.br/clojure-meetup-program/home[meetup support program] to encourage the creation of more local Clojure meetups and they have sprung up in many places! We will have a new meetup hub launching in early 2027 to find (or start!) your own.
 

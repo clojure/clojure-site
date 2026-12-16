@@ -1,0 +1,118 @@
+= State of Clojure 2026
+Alex Miller
+2026-12-16
+:jbake-type: post
+
+== Clojure Documentary
+
+The highlight of 2026 was the release of the Clojure documentary, https://www.youtube.com/watch?v=Y24vK_QDLFg[How One Programmer’s Pet Project Changed the Way We Think About Software] by https://www.cultrepo.com/[CultRepo]. Everyone enjoyed learning how Rich Hickey created Clojure and the community that has formed around it. Also check out the companion https://www.youtube.com/watch?v=hc112UhpHow[Q&A video] and https://clojure.org/about/documentary[resource page].
+
+== LLMs
+
+Perhaps in stark contrast to the very human-centric story of Clojure’s creation, we find the world of programming at an inflection point. Every discussion bends inexorably to the use (or non-use) of LLMs, what it means for our work, what it means to our industry, what it means to the profession of software development itself. Rich Hickey shared his thoughts in https://www.linkedin.com/pulse/ai-tool-rich-hickey-kjl8e/['AI' is Not a Tool]. Some other notable things worth checking out include Kris Jenkins’ https://www.youtube.com/watch?v=WhXPEmdNRpA[interview with Cameron Barre], and Felix Barbalet’s post https://felixbarbalet.com/simple-made-inevitable-the-economics-of-language-choice-in-the-llm-era/[Simple Made Inevitable: The Economics of Language Choice in the LLM Era]. Finally, we must highlight Stuart Halloway’s closing keynote from Clojure/Conj, https://www.youtube.com/watch?v=7yeH1DqK984[Making a Living (in the Age of AI)]. Don’t forget to look at the tree.
+
+Clojure itself clarified that its contributor agreement https://clojure.org/dev/contributor_agreement#_no_generated_code[does not allow generated code] - this applies to the language, the contrib libraries, and the web site itself, which are all covered by the CA. Several other prominent Clojure projects like https://codeberg.org/leiningen/leiningen/src/branch/stable/CONTRIBUTING.md[Leiningen] and https://github.com/clojurenative/commons/blob/main/CONTRIBUTING.md#ai-assisted-contribution-policy[Jank] also added statements disallowing LLM contributions.
+
+In the Clojure survey, we revamped the set of questions regarding AI this year. The share of developers using AI tools in their work increased from 70% in 2025 to 83% in 2026. In a new question this year we also asked how much of their code LLMs write and the median was 75% (average 64%)!
+
+image::/images/content/news/2026-12-16/2026-ai-code-pct.png[LLM generated percentage]
+
+Another new question explored where in their work they were using LLMs:
+
+image::/images/content/news/2026-12-16/AI-aspects.png[AI Usage Aspects]
+
+Developers are using AI most to do research and increase understanding, and then to produce tests and code. This should be an interesting question to watch year over year. 
+
+With respect to tools, a new question explored how people were interacting with LLM tools, and which tools they were using. The responses are clear that the predominant case is using Claude in the terminal:
+
+image::/images/content/news/2026-12-16/AI-how.png[AI Modalities]
+
+image::/images/content/news/2026-12-16/AI-tools.png[AI Tools]
+
+Next year we will check in on these again.
+
+== Dialects
+
+Another trend impossible to miss this year in the Clojure world was the rise of Clojure dialects. From its start, Clojure has been a hosted language that sits on not just one but many hosts, leveraging the best of each. In the earliest days, Rich built Clojure in parallel on both the JVM and .NET platforms. Before 1.0, Rich dropped work on the .NET host so he could make faster progress. From the later emergence of ClojureCLR (thanks to David Miller) to ClojureScript (long stewarded by David Nolen), and the emergence of Babashka (from Michiel Borkent aka borkdude), it was clear that the core of Clojure could travel.
+
+More than ever, Clojure is now reaching an ever growing list of platforms and hosts. Perhaps the most exciting new platform is https://jank-lang.org/blog/2026-12-11-clojurenative/[ClojureNative] (formerly Jank), embracing C++ interop at its core. Jeaye Wilkerson has been working full-time leading this effort and gave an https://www.youtube.com/watch?v=tHgApFhevrQ[enticing presentation] at Clojure/Conj with a stunning reveal at the end (stick around for that if you watch). Check the history of the https://jank-lang.org/blog/[blog] this year for lots more details on error messages, custom IR, and more.
+
+In addition to ClojureNative, we’ve seen many new dialects introduced this year (accelerated by AI). From the survey, we see a broad range in use:
+
+One of the benefits of simplicity is that the ideas of Clojure can spread. This opens new vistas, reaching new communities, new niches, and new capabilities that no one foresaw when Rich Hickey created Clojure. Dialects like ClojureDart, jolt, let-go and many more are adding new possibilities for native compilation, reaching iOS and Android clients, or targeting WASM.
+
+Some of the most interesting angles different dialects consider is whether to target their own host interop, and how much of JVM Clojure’s reliance on the JDK library is supported. Embracing the host means greater access to a new platform, while providing shims for the JDK can make existing code far more portable, both have tradeoffs.
+
+In the coming year, we expect these portability concerns to come to the forefront as Clojure users want their code to run across more dialects. A number of Clojure dialect creators met at the Conj to discuss these issues, as well as what it means to be “a Clojure”.
+
+== Language Evolution
+
+Of course, Clojure itself  is not standing still. This year saw heavy work on Clojure 1.13, with 12 alphas released in the 2nd half of the year. At this point, Clojure 1.13 is likely feature complete and should move expeditiously towards GA in early 2027. 
+
+At the center of 1.13  is a set of new features supporting programming with first-class names and connecting those names to structures at the point of use. The best guide to these new features is Rich Hickey’s Clojure/Conj keynote, https://www.youtube.com/watch?v=P5eO7BNyJao[In Context].
+
+While working on 1.13, the Clojure team also reacted to an increasing number of reports driven by LLM-assisted modeling and testing efforts. In response to critical issues, Clojure 1.12.5 through 1.12.8 were released in 2026. We recommend using the newest stable version of Clojure.
+
+In the survey, we saw that people continue to upgrade to the newest versions of Clojure, even the 1.13 alphas:
+
+image::/images/content/news/2026-12-16/clj-versions.png[Clojure Versions]
+
+No doubt, this willingness to upgrade stems from Clojure’s famous focus on stability and non-breaking changes, reducing risk.
+
+We also see that Clojure developers eagerly embrace new versions of Java as well, another platform with a strong tradition of backwards compatibility:
+
+image::/images/content/news/2026-12-16/java-versions.png[Java Versions]
+
+The latest versions of Java have continued to reduce startup time, reduce allocation, and improve garbage collection. If you have not tried Clojure on Java 27 or 28, the JVM performance dividends continue to arrive with every release. With Clojure 1.13, Clojure will finally move from its long-held Java 8 baseline to a minimum of Java 17.
+
+== Tool Evolution
+
+The development environment picture did not change significantly this year:
+
+image::/images/content/news/2026-12-16/dev-env.png[Development Environment]
+
+The Other responses bury perhaps the most interesting signal where people indicate that they are not using any development environment at all, just working directly with Claude in the terminal.
+
+Emacs continues to be a top favorite of Clojure users and this year saw some important milestones like https://metaredux.com/posts/2026/07/15/cider-2-0.html[CIDER 2.0], not to mention https://metaredux.com/posts/2026/11/01/nrepl-right-in-your-browser.html[nREPL in the browser], and many other project updates from Bozhidar Batsov and the rest of the fine folks working on these projects.
+
+When filtered to just developers using Clojure <=1 yr, Calva on VS Code is the clear favorite:
+
+image::/images/content/news/2026-12-16/new-dev-env.png[Development Environment]
+
+Calva is a beginner-friendly place to start and Peter Strömberg has continued to make things easier this year with the getting started project. Jarrod Taylor on the Clojure dev team also created some https://www.youtube.com/watch?v=NFDAChdzThg&list=PLZdCLR02grLrV9DixP5NEMT7gNaUWMIOl[Getting Started videos] and a new https://github.com/clojure/clojure-cli.repl[Clojure CLI REPL]. Stay tuned for more developments in this area in 2027.
+
+== Conferences and Meetups
+
+The biggest Clojure event of the year was the https://2026.clojure-conj.org[2026 Clojure/Conj] in Charlotte, NC. We had an exciting day of workshops and two great days of talks. We’ve already linked some of those talks above, but check out https://www.youtube.com/watch?v=P5eO7BNyJao&list=PLAkHRk3lgU_Q[the playlist] to see everything!  There were also great Clojure events at https://clojuredays.org/dcd2026.html[Dutch Clojure Days], and https://babashka.org/conf/[babashka-conf].
+
+In 2027, we will see the return of https://euroclojure.org/[EuroClojure] in Prague, Czechia May 19-21, https://clojuredays.org/[Dutch Clojure Days] in Amsterdam May 15, https://2027.heartconf.eu/[HeartConf] in Mechelen, Belgium Aug 18-19, and https://clojure-conj.org[Clojure/Conj location and date TBD. We hope you get a chance to experience the Clojure community in person in 2027.
+
+If those conferences don’t work for you, Nubank is also sponsoring a https://sites.google.com/nubank.com.br/clojure-meetup-program/home[meetup support program] to encourage the creation of more local Clojure meetups and they have sprung up in many places! We will have a new meetup hub launching in early 2027 to find (or start!) your own.
+
+== More Survey Results
+
+The results shown above are just a small portion of the full survey, https://www.surveymonkey.com/results/SM-waEZaolgEtoLtunafWiYGQ_3D_3D/[check out the full results] for lots more data.
+
+Also see the results from previous years:
+
+[cols="1,1,1",width=50%,frame=none,grid=none]
+|===
+a|
+* https://www.surveymonkey.com/results/SM-q_2Bk9jFSywg5RRgxNruucNQ_3D_3D/[2025]
+* https://www.surveymonkey.com/results/SM-hht04mGydwZ6Nqr7N8vjCA_3D_3D/[2024]
+* https://www.surveymonkey.com/results/SM-5QgPUw4aBbMUY3FJVRra2w_3D_3D/[2023]
+* https://www.surveymonkey.com/results/SM-QRiy0fSu3bmDK_2FSNMplVJw_3D_3D/[2022]
+* https://www.surveymonkey.com/results/SM-S2L8NR6K9[2021]
+a|
+* https://www.surveymonkey.com/results/SM-CDBF7CYT7/[2020]
+* https://www.surveymonkey.com/results/SM-S9JVNXNQV/[2019]
+* https://www.surveymonkey.com/results/SM-9BC5FNJ68/[2018]
+* https://www.surveymonkey.com/results/SM-7K6NXJY3/[2016]
+* http://blog.cognitect.com/blog/2016/1/28/state-of-clojure-2015-survey-results[2015]
+a|
+* http://blog.cognitect.com/blog/2014/10/20/results-of-2014-state-of-clojure-and-clojurescript-survey[2014]
+* https://cemerick.com/blog/2013/11/18/results-of-the-2013-state-of-clojure-clojurescript-survey.html[2013]
+* https://cemerick.com/blog/2012/08/06/results-of-the-2012-state-of-clojure-survey.html[2012]
+* https://cemerick.com/blog/2011/07/11/results-of-the-2011-state-of-clojure-survey.html[2011]
+* https://cemerick.com/blog/2010/06/07/results-from-the-state-of-clojure-summer-2010-survey.html[2010]
+|===
